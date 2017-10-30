@@ -1,4 +1,4 @@
-## Normal commands
+## Normal Commands
 
 Here is a list of single byte commands
 
