@@ -4,12 +4,8 @@ Here is a list of single byte commands
 
 |Command|Description|
 |:-:|:-:|
-|`!`|For loop|
-|`"`|If statement|
-|`#`|While loop|
 |`%`|Modulo|
 |`&`|Bitwise AND|
-|`'`|Open/close a string|
 |`(`|Increment|
 |`)`|Decrement|
 |`*`|Multiply|
